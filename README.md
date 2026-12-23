@@ -1,5 +1,10 @@
 # gnasdev community plugins
 
+> Kho này đã tách. Gửi plugin vào
+> [engreel-community-plugins](https://github.com/gnasdev/engreel-community-plugins) hoặc
+> [money-community-plugins](https://github.com/gnasdev/money-community-plugins).
+> App không còn đọc kho này; nó được giữ lại cho các tab chưa tải lại trang.
+
 Danh mục plugin cộng đồng cho [engreel](https://engreel.gnas.dev) và [money](https://money.gnas.dev).
 
 - [Viết plugin](docs/developing.md)
