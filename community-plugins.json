@@ -1,0 +1,36 @@
+[
+  {
+    "id": "hello-gnas",
+    "name": "Xin chào",
+    "author": "gnasdev",
+    "description": "Plugin mẫu: một lệnh, một trang, một tuỳ chọn và dữ liệu riêng.",
+    "repo": "gnasdev/community-plugins",
+    "apps": [
+      "engreel",
+      "money"
+    ],
+    "readme": "samples/hello-gnas/README.md"
+  },
+  {
+    "id": "money-wallet-summary",
+    "name": "Thu chi theo ví",
+    "author": "gnasdev",
+    "description": "Bảng số dư và tổng thu chi tháng này của từng ví. Chỉ đọc.",
+    "repo": "gnasdev/community-plugins",
+    "apps": [
+      "money"
+    ],
+    "readme": "samples/money-wallet-summary/README.md"
+  },
+  {
+    "id": "engreel-skill-snapshot",
+    "name": "Ảnh chụp kỹ năng",
+    "author": "gnasdev",
+    "description": "Một trang gọn hiện điểm và bậc từng kỹ năng, kèm nút đọc to.",
+    "repo": "gnasdev/community-plugins",
+    "apps": [
+      "engreel"
+    ],
+    "readme": "samples/engreel-skill-snapshot/README.md"
+  }
+]
