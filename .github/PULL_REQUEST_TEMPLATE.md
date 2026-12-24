@@ -1,10 +1,1 @@
-## Plugin
-
-- Repo:
-- Phiên bản:
-
-## Cam kết
-
-- [ ] Release có tag đúng bằng version, kèm `manifest.json`, `main.js`, `styles.css`
-- [ ] Đã đọc [luật](../docs/submitting.md#luật)
-- [ ] Plugin gọi mạng tới: (ghi "không" nếu không gọi)
+Kho này không nhận plugin mới. Gửi vào [engreel-community-plugins](https://github.com/gnasdev/engreel-community-plugins) hoặc [money-community-plugins](https://github.com/gnasdev/money-community-plugins).
